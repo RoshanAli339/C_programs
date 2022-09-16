@@ -1,0 +1,4 @@
+Hello friends
+Welcome to C programming
+This is program to copy data from one file
+to another.

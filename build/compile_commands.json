@@ -1,0 +1,477 @@
+[
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/addition_matrix.c.o -c /home/xtremer/Desktop/C_programs/addition_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/addition_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/alnum.c.o -c /home/xtremer/Desktop/C_programs/alnum.c",
+  "file": "/home/xtremer/Desktop/C_programs/alnum.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/binary_search.c.o -c /home/xtremer/Desktop/C_programs/binary_search.c",
+  "file": "/home/xtremer/Desktop/C_programs/binary_search.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/binfile.c.o -c /home/xtremer/Desktop/C_programs/binfile.c",
+  "file": "/home/xtremer/Desktop/C_programs/binfile.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/binfile2.c.o -c /home/xtremer/Desktop/C_programs/binfile2.c",
+  "file": "/home/xtremer/Desktop/C_programs/binfile2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/c_s_sen.c.o -c /home/xtremer/Desktop/C_programs/c_s_sen.c",
+  "file": "/home/xtremer/Desktop/C_programs/c_s_sen.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/calc.c.o -c /home/xtremer/Desktop/C_programs/calc.c",
+  "file": "/home/xtremer/Desktop/C_programs/calc.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/caluclator.c.o -c /home/xtremer/Desktop/C_programs/caluclator.c",
+  "file": "/home/xtremer/Desktop/C_programs/caluclator.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/checking.c.o -c /home/xtremer/Desktop/C_programs/checking.c",
+  "file": "/home/xtremer/Desktop/C_programs/checking.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/checking2.c.o -c /home/xtremer/Desktop/C_programs/checking2.c",
+  "file": "/home/xtremer/Desktop/C_programs/checking2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/commands.c.o -c /home/xtremer/Desktop/C_programs/commands.c",
+  "file": "/home/xtremer/Desktop/C_programs/commands.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/compare_str.c.o -c /home/xtremer/Desktop/C_programs/compare_str.c",
+  "file": "/home/xtremer/Desktop/C_programs/compare_str.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/complex.c.o -c /home/xtremer/Desktop/C_programs/complex.c",
+  "file": "/home/xtremer/Desktop/C_programs/complex.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/concat_str.c.o -c /home/xtremer/Desktop/C_programs/concat_str.c",
+  "file": "/home/xtremer/Desktop/C_programs/concat_str.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/copy_str.c.o -c /home/xtremer/Desktop/C_programs/copy_str.c",
+  "file": "/home/xtremer/Desktop/C_programs/copy_str.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/cosine.c.o -c /home/xtremer/Desktop/C_programs/cosine.c",
+  "file": "/home/xtremer/Desktop/C_programs/cosine.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/count_len_using_log.c.o -c /home/xtremer/Desktop/C_programs/count_len_using_log.c",
+  "file": "/home/xtremer/Desktop/C_programs/count_len_using_log.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/countries.c.o -c /home/xtremer/Desktop/C_programs/countries.c",
+  "file": "/home/xtremer/Desktop/C_programs/countries.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/currencies.c.o -c /home/xtremer/Desktop/C_programs/currencies.c",
+  "file": "/home/xtremer/Desktop/C_programs/currencies.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/customer_files.c.o -c /home/xtremer/Desktop/C_programs/customer_files.c",
+  "file": "/home/xtremer/Desktop/C_programs/customer_files.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/customer_records.c.o -c /home/xtremer/Desktop/C_programs/customer_records.c",
+  "file": "/home/xtremer/Desktop/C_programs/customer_records.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/del_arr.c.o -c /home/xtremer/Desktop/C_programs/del_arr.c",
+  "file": "/home/xtremer/Desktop/C_programs/del_arr.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/del_dup_str.c.o -c /home/xtremer/Desktop/C_programs/del_dup_str.c",
+  "file": "/home/xtremer/Desktop/C_programs/del_dup_str.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/del_position.c.o -c /home/xtremer/Desktop/C_programs/del_position.c",
+  "file": "/home/xtremer/Desktop/C_programs/del_position.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/deleteion.c.o -c /home/xtremer/Desktop/C_programs/deleteion.c",
+  "file": "/home/xtremer/Desktop/C_programs/deleteion.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/dice.c.o -c /home/xtremer/Desktop/C_programs/dice.c",
+  "file": "/home/xtremer/Desktop/C_programs/dice.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/digital_clock.c.o -c /home/xtremer/Desktop/C_programs/digital_clock.c",
+  "file": "/home/xtremer/Desktop/C_programs/digital_clock.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/dp_matrix.c.o -c /home/xtremer/Desktop/C_programs/dp_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/dp_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/encoding.c.o -c /home/xtremer/Desktop/C_programs/encoding.c",
+  "file": "/home/xtremer/Desktop/C_programs/encoding.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/even_oddnew.c.o -c /home/xtremer/Desktop/C_programs/even_oddnew.c",
+  "file": "/home/xtremer/Desktop/C_programs/even_oddnew.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/exam.c.o -c /home/xtremer/Desktop/C_programs/exam.c",
+  "file": "/home/xtremer/Desktop/C_programs/exam.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/explain.c.o -c /home/xtremer/Desktop/C_programs/explain.c",
+  "file": "/home/xtremer/Desktop/C_programs/explain.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/fibonacci_search.c.o -c /home/xtremer/Desktop/C_programs/fibonacci_search.c",
+  "file": "/home/xtremer/Desktop/C_programs/fibonacci_search.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/fibonacci_series.c.o -c /home/xtremer/Desktop/C_programs/fibonacci_series.c",
+  "file": "/home/xtremer/Desktop/C_programs/fibonacci_series.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/files.c.o -c /home/xtremer/Desktop/C_programs/files.c",
+  "file": "/home/xtremer/Desktop/C_programs/files.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/files2.c.o -c /home/xtremer/Desktop/C_programs/files2.c",
+  "file": "/home/xtremer/Desktop/C_programs/files2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/fileseeking.c.o -c /home/xtremer/Desktop/C_programs/fileseeking.c",
+  "file": "/home/xtremer/Desktop/C_programs/fileseeking.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/final.c.o -c /home/xtremer/Desktop/C_programs/final.c",
+  "file": "/home/xtremer/Desktop/C_programs/final.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/firstlast.c.o -c /home/xtremer/Desktop/C_programs/firstlast.c",
+  "file": "/home/xtremer/Desktop/C_programs/firstlast.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/hello.c.o -c /home/xtremer/Desktop/C_programs/hello.c",
+  "file": "/home/xtremer/Desktop/C_programs/hello.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/hr1.c.o -c /home/xtremer/Desktop/C_programs/hr1.c",
+  "file": "/home/xtremer/Desktop/C_programs/hr1.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/hr2.c.o -c /home/xtremer/Desktop/C_programs/hr2.c",
+  "file": "/home/xtremer/Desktop/C_programs/hr2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/inserting_arr.c.o -c /home/xtremer/Desktop/C_programs/inserting_arr.c",
+  "file": "/home/xtremer/Desktop/C_programs/inserting_arr.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/linear_search.c.o -c /home/xtremer/Desktop/C_programs/linear_search.c",
+  "file": "/home/xtremer/Desktop/C_programs/linear_search.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/luckyfour.c.o -c /home/xtremer/Desktop/C_programs/luckyfour.c",
+  "file": "/home/xtremer/Desktop/C_programs/luckyfour.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/marks.c.o -c /home/xtremer/Desktop/C_programs/marks.c",
+  "file": "/home/xtremer/Desktop/C_programs/marks.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/max_of_four.c.o -c /home/xtremer/Desktop/C_programs/max_of_four.c",
+  "file": "/home/xtremer/Desktop/C_programs/max_of_four.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/menu_array.c.o -c /home/xtremer/Desktop/C_programs/menu_array.c",
+  "file": "/home/xtremer/Desktop/C_programs/menu_array.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/menu_matrix.c.o -c /home/xtremer/Desktop/C_programs/menu_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/menu_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/menu_numbers.c.o -c /home/xtremer/Desktop/C_programs/menu_numbers.c",
+  "file": "/home/xtremer/Desktop/C_programs/menu_numbers.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/mod_matrix.c.o -c /home/xtremer/Desktop/C_programs/mod_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/mod_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/multiples_10.c.o -c /home/xtremer/Desktop/C_programs/multiples_10.c",
+  "file": "/home/xtremer/Desktop/C_programs/multiples_10.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/multiplication_matrix.c.o -c /home/xtremer/Desktop/C_programs/multiplication_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/multiplication_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/name_sort.c.o -c /home/xtremer/Desktop/C_programs/name_sort.c",
+  "file": "/home/xtremer/Desktop/C_programs/name_sort.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/name_sort2.c.o -c /home/xtremer/Desktop/C_programs/name_sort2.c",
+  "file": "/home/xtremer/Desktop/C_programs/name_sort2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/names.c.o -c /home/xtremer/Desktop/C_programs/names.c",
+  "file": "/home/xtremer/Desktop/C_programs/names.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/nemp.c.o -c /home/xtremer/Desktop/C_programs/nemp.c",
+  "file": "/home/xtremer/Desktop/C_programs/nemp.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/new.c.o -c /home/xtremer/Desktop/C_programs/new.c",
+  "file": "/home/xtremer/Desktop/C_programs/new.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/nursery.c.o -c /home/xtremer/Desktop/C_programs/nursery.c",
+  "file": "/home/xtremer/Desktop/C_programs/nursery.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/pascals_triangle.c.o -c /home/xtremer/Desktop/C_programs/pascals_triangle.c",
+  "file": "/home/xtremer/Desktop/C_programs/pascals_triangle.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/pattern.c.o -c /home/xtremer/Desktop/C_programs/pattern.c",
+  "file": "/home/xtremer/Desktop/C_programs/pattern.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/pattern1.c.o -c /home/xtremer/Desktop/C_programs/pattern1.c",
+  "file": "/home/xtremer/Desktop/C_programs/pattern1.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/perfect_1000.c.o -c /home/xtremer/Desktop/C_programs/perfect_1000.c",
+  "file": "/home/xtremer/Desktop/C_programs/perfect_1000.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/po1.c.o -c /home/xtremer/Desktop/C_programs/po1.c",
+  "file": "/home/xtremer/Desktop/C_programs/po1.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/pointers_add.c.o -c /home/xtremer/Desktop/C_programs/pointers_add.c",
+  "file": "/home/xtremer/Desktop/C_programs/pointers_add.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/prime_factors.c.o -c /home/xtremer/Desktop/C_programs/prime_factors.c",
+  "file": "/home/xtremer/Desktop/C_programs/prime_factors.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/primes.c.o -c /home/xtremer/Desktop/C_programs/primes.c",
+  "file": "/home/xtremer/Desktop/C_programs/primes.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/randoms.c.o -c /home/xtremer/Desktop/C_programs/randoms.c",
+  "file": "/home/xtremer/Desktop/C_programs/randoms.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/reorder_strings.c.o -c /home/xtremer/Desktop/C_programs/reorder_strings.c",
+  "file": "/home/xtremer/Desktop/C_programs/reorder_strings.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/replace.c.o -c /home/xtremer/Desktop/C_programs/replace.c",
+  "file": "/home/xtremer/Desktop/C_programs/replace.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/rev_str.c.o -c /home/xtremer/Desktop/C_programs/rev_str.c",
+  "file": "/home/xtremer/Desktop/C_programs/rev_str.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/reverse_number.c.o -c /home/xtremer/Desktop/C_programs/reverse_number.c",
+  "file": "/home/xtremer/Desktop/C_programs/reverse_number.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/revs.c.o -c /home/xtremer/Desktop/C_programs/revs.c",
+  "file": "/home/xtremer/Desktop/C_programs/revs.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/scambler_game.c.o -c /home/xtremer/Desktop/C_programs/scambler_game.c",
+  "file": "/home/xtremer/Desktop/C_programs/scambler_game.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/scores.c.o -c /home/xtremer/Desktop/C_programs/scores.c",
+  "file": "/home/xtremer/Desktop/C_programs/scores.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/seperate_digs.c.o -c /home/xtremer/Desktop/C_programs/seperate_digs.c",
+  "file": "/home/xtremer/Desktop/C_programs/seperate_digs.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/series1.c.o -c /home/xtremer/Desktop/C_programs/series1.c",
+  "file": "/home/xtremer/Desktop/C_programs/series1.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/series2.c.o -c /home/xtremer/Desktop/C_programs/series2.c",
+  "file": "/home/xtremer/Desktop/C_programs/series2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/shooting_craps.c.o -c /home/xtremer/Desktop/C_programs/shooting_craps.c",
+  "file": "/home/xtremer/Desktop/C_programs/shooting_craps.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/sine.c.o -c /home/xtremer/Desktop/C_programs/sine.c",
+  "file": "/home/xtremer/Desktop/C_programs/sine.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/skew_symmetric_matrix.c.o -c /home/xtremer/Desktop/C_programs/skew_symmetric_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/skew_symmetric_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/string_split.c.o -c /home/xtremer/Desktop/C_programs/string_split.c",
+  "file": "/home/xtremer/Desktop/C_programs/string_split.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/strong_range.c.o -c /home/xtremer/Desktop/C_programs/strong_range.c",
+  "file": "/home/xtremer/Desktop/C_programs/strong_range.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/studentinfo.c.o -c /home/xtremer/Desktop/C_programs/studentinfo.c",
+  "file": "/home/xtremer/Desktop/C_programs/studentinfo.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/studentinfos.c.o -c /home/xtremer/Desktop/C_programs/studentinfos.c",
+  "file": "/home/xtremer/Desktop/C_programs/studentinfos.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/sum_digits.c.o -c /home/xtremer/Desktop/C_programs/sum_digits.c",
+  "file": "/home/xtremer/Desktop/C_programs/sum_digits.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/symmetric_matrix.c.o -c /home/xtremer/Desktop/C_programs/symmetric_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/symmetric_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/test.c.o -c /home/xtremer/Desktop/C_programs/test.c",
+  "file": "/home/xtremer/Desktop/C_programs/test.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/text_sorting.c.o -c /home/xtremer/Desktop/C_programs/text_sorting.c",
+  "file": "/home/xtremer/Desktop/C_programs/text_sorting.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/timeperiods.c.o -c /home/xtremer/Desktop/C_programs/timeperiods.c",
+  "file": "/home/xtremer/Desktop/C_programs/timeperiods.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/transpose2.c.o -c /home/xtremer/Desktop/C_programs/transpose2.c",
+  "file": "/home/xtremer/Desktop/C_programs/transpose2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/transpose_matrix.c.o -c /home/xtremer/Desktop/C_programs/transpose_matrix.c",
+  "file": "/home/xtremer/Desktop/C_programs/transpose_matrix.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/variance.c.o -c /home/xtremer/Desktop/C_programs/variance.c",
+  "file": "/home/xtremer/Desktop/C_programs/variance.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/test2.c.o -c /home/xtremer/Desktop/C_programs/test2.c",
+  "file": "/home/xtremer/Desktop/C_programs/test2.c"
+},
+{
+  "directory": "/home/xtremer/Desktop/C_programs/build",
+  "command": "/usr/bin/gcc -I/home/xtremer/Desktop/C_programs/. -g -std=gnu11 -o CMakeFiles/C_programs.dir/codeathonq1.c.o -c /home/xtremer/Desktop/C_programs/codeathonq1.c",
+  "file": "/home/xtremer/Desktop/C_programs/codeathonq1.c"
+}
+]

@@ -1,0 +1,3 @@
+/home/xtremer/Desktop/C_programs/build/CMakeFiles/C_programs.dir
+/home/xtremer/Desktop/C_programs/build/CMakeFiles/edit_cache.dir
+/home/xtremer/Desktop/C_programs/build/CMakeFiles/rebuild_cache.dir
