@@ -1,9 +1,3 @@
 {
-    "C_Cpp.errorSquiggles": "Disabled",
-    "files.associations": {
-        "*html": "html",
-        "sstream": "c",
-        "random": "c"
-    },
-    "cmake.configureOnOpen": false
+    "C_Cpp.errorSquiggles": "Disabled"
 }
