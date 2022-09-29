@@ -4,5 +4,6 @@
         "*html": "html",
         "sstream": "c",
         "random": "c"
-    }
+    },
+    "cmake.configureOnOpen": false
 }
