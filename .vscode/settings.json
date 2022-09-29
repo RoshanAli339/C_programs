@@ -2,6 +2,7 @@
     "C_Cpp.errorSquiggles": "Disabled",
     "files.associations": {
         "*html": "html",
-        "sstream": "c"
+        "sstream": "c",
+        "random": "c"
     }
 }

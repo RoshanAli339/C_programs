@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int factorial(int);
-void revStr(char*);
+void revStr(char *str);
 int fib(int);
 
 int main()

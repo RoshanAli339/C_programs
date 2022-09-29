@@ -3,7 +3,7 @@
 int main()
 {
     char file1[20], file2[20];
-    printf("Enter first file name: ");
+    printf("Enter first f ile name: ");
     scanf(" %[^\n]", file1);
 
     printf("Enter second file name: ");
