@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <ctype.h>
 
-//to find the factorial of a number by using simple recusrion
+//to find the factorial of a number by using simple recursion
 int factorial(int n)
 {
     if(n == 1)
